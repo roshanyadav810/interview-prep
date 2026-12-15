@@ -2,6 +2,10 @@ package blockingqueue;
 
 import java.util.Optional;
 
+/*
+* Implementation test of blocking queue using multiple producers and consumers
+* */
+
 public class Main {
     public static void main(String[] args) throws InterruptedException {
         BlockingQueue<Integer> queue = new BlockingQueue<>(5);
